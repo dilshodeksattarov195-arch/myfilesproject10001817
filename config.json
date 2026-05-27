@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searchppdate",
+        "uuid": 6114205,
+        "checksum": "aonrs3"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
